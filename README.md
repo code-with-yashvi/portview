@@ -10,5 +10,5 @@
 ## 🚀 Quick Start (From Source)
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/code-with-yashvi/portview.git](https://github.com/code-with-yashvi/portview.git)
+   git clone [https://github.com/build-with-yashvi/portview.git](https://github.com/build-with-yashvi/portview.git)
    cd portview
